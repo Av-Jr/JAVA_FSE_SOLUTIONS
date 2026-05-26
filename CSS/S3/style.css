@@ -1,0 +1,71 @@
+/*universal selector*/
+*, *::after, *::before{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+}
+
+/*body Styles*/
+body{
+    height : 100vh;
+    width : 100vw;
+
+    background : grey;
+
+    display : flex;
+    flex-direction : column;
+
+    justify-content : center;
+    align-items : center;
+    gap : 10px;
+}
+
+/*styles for main Banner*/
+#mainBanner{
+    width : 300px;
+
+    padding : 10px;
+    border-radius : 10px;
+
+    text-align : center;
+
+    background: white;
+}
+
+/*styles for h2 headers*/
+h2{
+    width : 200px;
+
+    padding : 10px;
+    border-radius : 5px;
+
+    text-align : center;
+
+    background : black;
+    color : white;
+}
+
+/*event Card Styles*/
+.eventCard{
+    width : 300px;
+    aspect-ratio : 1;
+
+    padding  : 10px;
+    border-radius : 5px;
+
+    background : yellow;
+}
+
+/*style for p tag and h3 using same class*/
+.smallData{
+    width : fit-content;
+
+    padding : 10px;
+    border-radius : 5px;
+
+    text-align : center;
+
+    background : rgba(255, 255, 255, 0.3);
+    backdrop-filter : blur(30px);
+    color : pink;
+}
