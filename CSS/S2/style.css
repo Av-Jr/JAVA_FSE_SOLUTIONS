@@ -1,0 +1,32 @@
+
+/*BODY styles*/
+body{
+    width : 100vw;
+    height : 100vh;
+
+    background : grey;
+
+    display : flex;
+    flex-direction : column;
+
+    justify-content :center;
+    align-items : center;
+}
+
+/*Style for Primary header*/
+h1{
+    color : white;
+
+    font-style : italic;
+}
+
+/*Style for main Send Button*/
+.mainSend-button{
+    width : 50px;
+    aspect-ratio : 16/9;
+
+    background : pink;
+
+    font-weight : bold;
+    color : black;
+}
